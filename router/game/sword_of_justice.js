@@ -1,0 +1,1 @@
+module.exports = require('../../lib/gameRouter')('sword_of_justice');

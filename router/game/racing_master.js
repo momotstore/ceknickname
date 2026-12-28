@@ -1,0 +1,1 @@
+module.exports = require('../../lib/gameRouter')('racing_master');

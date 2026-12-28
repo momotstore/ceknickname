@@ -1,0 +1,1 @@
+module.exports = require('../../lib/gameRouter')('zenles_zone_zero');
